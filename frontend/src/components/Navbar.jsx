@@ -7,7 +7,7 @@ const Navbar = ({
         <nav className="navbar">
 
             <h2 className="logo">
-                Local Store
+                Local Store Platform
             </h2>
 
             <ul className="nav-links">

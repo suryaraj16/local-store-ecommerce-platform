@@ -1,29 +1,23 @@
 const ProductCard = ({ product, addToCart }) => {
 
-    return (
-        <div className="card">
+  return (
 
-            <img
-                src={product.image}
-                alt={product.title}
-                className="product-image"
-            />
+    <div className="product-card">
 
-            <h2>{product.title}</h2>
+      <img src={product.image} alt={product.name} />
 
-            <p>{product.description}</p>
+      <h2>{product.name}</h2>
 
-            <h3>₹ {product.price}</h3>
+      <p>{product.description}</p>
 
-            <button
-                className="cart-btn"
-                onClick={() => addToCart(product)}
-            >
-                Add To Cart
-            </button>
+      <h3>₹ {product.price}</h3>
 
-        </div>
-    );
+      <button onClick={() => addToCart(product)}>
+        Add To Cart
+      </button>
+
+    </div>
+  );
 };
 
 export default ProductCard;
